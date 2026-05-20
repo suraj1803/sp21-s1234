@@ -76,6 +76,7 @@ public class CheckLabConfig {
 
 		String yourOS = System.getProperty("os.name").toLowerCase();
 		String yourOSVersion = System.getProperty("os.version");
+		System.out.println(System.getenv("REPO_DIR"));
 
 		if (yourOS.contains("windows")) {
 			checkConfig(true);
